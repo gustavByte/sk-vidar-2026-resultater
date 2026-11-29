@@ -1,0 +1,14 @@
+Team Macody Kvalømilen Vinterløp
+Dato: 28.11.2026
+Distanse: 10 km
+
+SK Vidar-resultater:
+- Kristian Brenni | Menn 20-24 | 32:51 | 5. blant menn | 5. totalt | 2. i klassen
+
+Resultatkilde: https://my.raceresult.com/418012/results#0_A81170
+Klassifiseringskilde: https://www.sportsidioten.no/resultater/team-macody-kvalomilen-vinterlop-2026/
+Tilgjengelighet: Offisiell chiptid i resultatlisten. Detaljene bekrefter brutto, netto og alle tre plasseringene.
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Kristian Brenni: {"status": "unavailable", "distance_km": 10, "checkpoint_km": 5, "first_label": "Første 5 km", "second_label": "Siste 5 km", "reason": "Race Result viser bare start og mål. Ingen 5 km-passering.", "selected_finish_basis": "chip", "source": {"url": "https://my3.raceresult.com/418012/details2/view?lang=en&mid=0&standalone=false&pid=832", "sha256": "ee9ec50a8c7493eca468d7fa9d8b49177b1eee9177fbaccd365768cab5626490", "fetched_at": "2026-11-29T11:56:14+00:00"}, "timing_points": {"Mål (netto)": "32:51"}}

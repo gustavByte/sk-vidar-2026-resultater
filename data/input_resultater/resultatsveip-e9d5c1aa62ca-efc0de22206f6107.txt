@@ -1,0 +1,14 @@
+Lierløpet
+Dato: 22.11.2026
+Distanse: 10 km
+
+SK Vidar-resultater:
+- Emilia Arratia Evensen | K23 | 0:41:40 | 1. blant kvinner | 7. totalt | 1. i klassen
+
+Resultatkilde: https://live.ultimate.dk/desktop/front/index.php?eventid=8173
+Klassifiseringskilde: https://rundrm.no/lierlopet/
+Tilgjengelighet: Offisiell resultatliste og netto sluttid kontrollert i deltakerens detaljvisning.
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Emilia Arratia Evensen: {"status": "unavailable", "distance_km": 10.0, "checkpoint_km": 5.0, "first_label": "Første 5 km", "second_label": "Siste 5 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=880&language=en", "sha256": "c8576a2561b38126d2c9ea75d2d09924715b85200bd687487772f82d6293e625", "fetched_at": "2026-11-29T11:47:56+00:00"}, "timing_points": {"4.2 KM": "18:04", "10 KM": "41:40"}}

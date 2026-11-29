@@ -1,0 +1,21 @@
+Firenze Marathon
+Dato: 29.11.2026
+Distanse: Maraton
+
+SK Vidar-resultater:
+- Julie Thorp | NC | 02:55:43
+- Anniken Dehli | NC | 03:31:27
+
+Resultatkilde: https://www.endu.net/events/firenze-marathon-3/results?eventId=102457&raceId=63516&categoryId=0&optionId=657316
+Klassifiseringskilde: https://www.endu.net/events/firenze-marathon-3/results?eventId=102457&raceId=63516&categoryId=0&optionId=657316
+Tilgjengelighet: ENDU oppgir NC og viser ingen plasseringer. Netto sluttid fra real time. Netto halvmaratonpasseringer: 1:28:39 og 1:27:04.
+
+Mellomtider:
+Samme tidsgrunnlag som sluttiden. Siste del = sluttid minus første del. Ved omregning fra brutto til netto brukes dokumentert startforsinkelse; avrundede kildetider kan gi ett sekund avvik.
+- Julie Thorp | Første halvmaraton: 1:28:39 | Siste halvmaraton: 1:27:04 | Splitt: −1:35
+- Anniken Dehli | Første halvmaraton: 1:46:53 | Siste halvmaraton: 1:44:34 | Splitt: −2:19
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Julie Thorp: {"status": "available", "distance_km": 42.195, "checkpoint_km": 21.0975, "first_label": "Første halvmaraton", "second_label": "Siste halvmaraton", "cumulative_basis": "reported", "cumulative_time": "01:29:37", "finish_time": "02:56:41", "reported_time": "02:56:41", "chip_time": "02:55:43", "timing_basis_note": "ENDU viser kumulative bruttotider til hele sekunder. Netto passering = brutto passering minus differansen mellom offisiell sluttid og real time. Avrundingen kan gi ett sekund avvik.", "selected_finish_basis": "chip", "source": {"url": "https://www.endu.net/api/results/6b0be67ff176212d586264b7", "sha256": "f2f8a288ed492015a7dbd3797b2ee9cabfe2f3d57f6f1c6be1667bd3552a191e", "fetched_at": "2026-11-29T11:51:16+00:00"}, "timing_points": {"5Km": "00:22:09", "10Km": "00:43:13", "15Km": "01:04:11", "Half Marathon": "01:29:37", "25Km": "01:46:08", "30Km": "02:07:05", "35Km": "02:27:40", "40Km": "02:47:50", "Finish": "02:56:41"}}
+- Anniken Dehli: {"status": "available", "distance_km": 42.195, "checkpoint_km": 21.0975, "first_label": "Første halvmaraton", "second_label": "Siste halvmaraton", "cumulative_basis": "reported", "cumulative_time": "01:57:03", "finish_time": "03:41:37", "reported_time": "03:41:37", "chip_time": "03:31:27", "timing_basis_note": "ENDU viser kumulative bruttotider til hele sekunder. Netto passering = brutto passering minus differansen mellom offisiell sluttid og real time. Avrundingen kan gi ett sekund avvik.", "selected_finish_basis": "chip", "source": {"url": "https://www.endu.net/api/results/6b0be67ff176212d58625f65", "sha256": "059d22dd9f64ce6513b34a665925a2ca60608f7d95492b2504255f9d9c006f49", "fetched_at": "2026-11-29T11:51:17+00:00"}, "timing_points": {"5Km": "00:35:01", "10Km": "01:00:21", "15Km": "01:25:52", "Half Marathon": "01:57:03", "25Km": "02:16:40", "30Km": "02:42:09", "35Km": "03:06:57", "40Km": "03:31:12", "Finish": "03:41:37"}}

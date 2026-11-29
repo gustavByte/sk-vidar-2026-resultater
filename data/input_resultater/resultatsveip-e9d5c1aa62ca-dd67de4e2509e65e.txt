@@ -1,0 +1,18 @@
+Lierløpet
+Dato: 22.11.2026
+Distanse: Halvmaraton
+
+SK Vidar-resultater:
+- Stein Ellingsen * | M23 | 1:20:03 | 2. blant menn | 2. totalt | 2. i klassen
+- Vidar Stenset | M45 | 1:22:27 | 3. blant menn | 3. totalt | 1. i klassen
+- Hege Njå Bjørkmann | K45 | 1:26:18 | 1. blant kvinner | 4. totalt | 1. i klassen
+
+Resultatkilde: https://live.ultimate.dk/desktop/front/index.php?eventid=8173
+Klassifiseringskilde: https://rundrm.no/lierlopet/
+Tilgjengelighet: Offisiell resultatliste og netto sluttid kontrollert i deltakerens detaljvisning.
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Stein Ellingsen *: {"status": "unavailable", "distance_km": 21.0975, "checkpoint_km": 10.0, "first_label": "Første 10 km", "second_label": "Siste 11,0975 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=2460&language=en", "sha256": "6ad4db102cf453357d2cc007d7c8f39b2555443fecb6a8d18cbffc2968371754", "fetched_at": "2026-11-29T11:47:56+00:00"}, "timing_points": {"3.8 KM": "14:40", "9.5 KM": "36:26", "15.3 KM": "58:23", "21.1 KM": "1:20:03"}}
+- Vidar Stenset: {"status": "unavailable", "distance_km": 21.0975, "checkpoint_km": 10.0, "first_label": "Første 10 km", "second_label": "Siste 11,0975 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=2464&language=en", "sha256": "66239f16d5eb11f15ca53a9c42c8ea211a0d196306abad25e2eb3609f3d32802", "fetched_at": "2026-11-29T11:47:57+00:00"}, "timing_points": {"3.8 KM": "15:27", "9.5 KM": "38:05", "15.3 KM": "1:00:27", "21.1 KM": "1:22:27"}}
+- Hege Njå Bjørkmann: {"status": "unavailable", "distance_km": 21.0975, "checkpoint_km": 10.0, "first_label": "Første 10 km", "second_label": "Siste 11,0975 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=2475&language=en", "sha256": "53ed206b72a4609197a7777ea1beac3284870b2762072fc85b27b083749b4552", "fetched_at": "2026-11-29T11:47:57+00:00"}, "timing_points": {"3.8 KM": "15:34", "9.5 KM": "38:59", "15.3 KM": "1:02:43", "21.1 KM": "1:26:18"}}

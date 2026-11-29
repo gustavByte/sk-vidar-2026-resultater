@@ -1,0 +1,18 @@
+Lierløpet
+Dato: 22.11.2026
+Distanse: 5 km
+
+SK Vidar-resultater:
+- Thomas Nordbø Berg | M40 | 0:17:42 | 3. blant menn | 3. totalt | 1. i klassen
+- Sonia Slettvåg | K11 | 0:19:59 | 2. blant kvinner | 7. totalt | 1. i klassen
+- Noomi Linnea Stenset | K12 | 0:20:59 | 3. blant kvinner | 10. totalt | 1. i klassen
+
+Resultatkilde: https://live.ultimate.dk/desktop/front/index.php?eventid=8173
+Klassifiseringskilde: https://rundrm.no/lierlopet/
+Tilgjengelighet: Offisiell resultatliste og netto sluttid kontrollert i deltakerens detaljvisning.
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Thomas Nordbø Berg: {"status": "unavailable", "distance_km": 5.0, "checkpoint_km": 2.5, "first_label": "Første 2,5 km", "second_label": "Siste 2,5 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=1775&language=en", "sha256": "f2485cf8f3bfa1b84f91be8562f699ad7fb0a602bb2ff797be877991b86e0295", "fetched_at": "2026-11-29T11:47:54+00:00"}, "timing_points": {"5 KM": "17:42"}}
+- Sonia Slettvåg: {"status": "unavailable", "distance_km": 5.0, "checkpoint_km": 2.5, "first_label": "Første 2,5 km", "second_label": "Siste 2,5 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=1777&language=en", "sha256": "13525623bcff941fa3b0237fa22095efc7c15222ca70ac3906585024a631c15d", "fetched_at": "2026-11-29T11:47:55+00:00"}, "timing_points": {"5 KM": "19:59"}}
+- Noomi Linnea Stenset: {"status": "unavailable", "distance_km": 5.0, "checkpoint_km": 2.5, "first_label": "Første 2,5 km", "second_label": "Siste 2,5 km", "reason": "Offisiell detaljvisning mangler den aktuelle mellompasseringen.", "selected_finish_basis": "reported", "source": {"url": "https://live.ultimate.dk/desktop/front/data.php?eventid=8173&mode=participantinfo&pid=1765&language=en", "sha256": "1d38c58bdc9c8fe87ee342282961a9d49522891cd43b6a6df34ced5172a0cb09", "fetched_at": "2026-11-29T11:47:55+00:00"}, "timing_points": {"5 KM": "20:59"}}
