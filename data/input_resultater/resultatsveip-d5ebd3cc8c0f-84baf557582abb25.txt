@@ -1,0 +1,18 @@
+Maratonkarusellen 2026 løp 6 Bergen Adventsmaraton
+Dato: 05.12.2026
+Distanse: Maraton
+
+SK Vidar-resultater:
+- Liv Berit Jegteberg Lystad | Kvinner 65-69 | 4:38:15 | 2. blant kvinner | 44. totalt | 1. i klassen
+
+Resultatkilde: https://live.eqtiming.com/78638#result:322381-0-1372542-1-1-
+Klassifiseringskilde: https://www.sportsidioten.no/resultater/bergen-adventsmaraton-2026/
+Tilgjengelighet: Hele målresultatlisten: 51 rader på Helmaraton. Arrangøren oppgir 21,1 km ved kontrollen. Eksakt halvmaraton er ikke dokumentert. 2:16:02 / 2:22:13
+
+Mellomtider:
+Samme tidsgrunnlag som sluttiden. Siste del = sluttid minus første del. Ved omregning fra brutto til netto brukes dokumentert startforsinkelse; avrundede kildetider kan gi ett sekund avvik.
+- Liv Berit Jegteberg Lystad | Til 21,1 km: 2:16:02 | Fra 21,1 km til mål: 2:22:13 | Splitt: ulike deldistanser
+
+Offisielle passeringer og kildekontroll:
+Uavklart tidsgrunnlag er bevart som kildeobservasjon og brukes ikke som netto mellomtid. Ingen manglende passering er anslått.
+- Liv Berit Jegteberg Lystad: {"status": "available", "distance_km": 42.195, "checkpoint_km": 21.1, "first_label": "Til 21,1 km", "second_label": "Fra 21,1 km til mål", "cumulative_basis": "chip", "cumulative_time": "2:16:02", "finish_time": "4:38:15", "reported_time": "4:38:15", "chip_time": "4:38:15", "halfway_note": "Arrangøren oppgir 21,1 km ved kontrollen. Eksakt halvmaraton er ikke dokumentert.", "timing_basis_note": "Offisielle kumulative tider. Ingen omregning der netto og brutto er identiske.", "selected_finish_basis": "chip", "source": {"url": "https://live.eqtiming.com/api/Result/Total/78638/322381?station=1372540&count=20000", "sha256": "f0b5b8aa9feb6b0a930d43cd4584a913c0e8282e157bd2d0b84a31269e67ec69", "fetched_at": "2026-12-06T19:03:53+00:00"}, "timing_points": {"Passering 10,5 km": "1:09:16", "Passering 21,1 km": "2:16:02", "Passering 31,6 km": "3:28:04"}, "other_official_points": [{"distance_km": 10.5, "reported_time": "1:09:16", "chip_time": "1:09:16", "source": {"url": "https://live.eqtiming.com/api/Result/Total/78638/322381?station=1372539&count=20000", "sha256": "fa92b8175f53782076c4693526a229da77d1a7e717b53bc98a4e741d7aefeaea", "fetched_at": "2026-12-06T19:03:53+00:00"}}, {"distance_km": 21.1, "reported_time": "2:16:02", "chip_time": "2:16:02", "source": {"url": "https://live.eqtiming.com/api/Result/Total/78638/322381?station=1372540&count=20000", "sha256": "f0b5b8aa9feb6b0a930d43cd4584a913c0e8282e157bd2d0b84a31269e67ec69", "fetched_at": "2026-12-06T19:03:53+00:00"}}, {"distance_km": 31.6, "reported_time": "3:28:04", "chip_time": "3:28:04", "source": {"url": "https://live.eqtiming.com/api/Result/Total/78638/322381?station=1372541&count=20000", "sha256": "e15d15a3ea32999358b75876ec78befa37124bb6a024538210ec9e83d4d241a7", "fetched_at": "2026-12-06T19:03:54+00:00"}}]}
